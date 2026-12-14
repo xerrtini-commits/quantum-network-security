@@ -35,7 +35,6 @@ This is a simulation-based study, not an implementation or security audit of QNo
 
 ## Research documentation
 - [Research design and threat model](docs/research-design.md)
-- [Seven-day implementation roadmap](docs/roadmap.md)
 
 ## Selected literature
 - Delle Donne et al., *An operating system for executing applications on quantum network nodes*, Nature (2025). https://doi.org/10.1038/s41586-025-08704-w
